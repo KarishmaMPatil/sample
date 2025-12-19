@@ -12,7 +12,7 @@
 ~h
 # Command Line History (newest to oldest):
 :wq
-|2,0,1766140246,,"wq"
+|2,0,1766140526,,"wq"
 
 # Search String History (newest to oldest):
 
@@ -25,12 +25,22 @@
 # Registers:
 
 # File marks:
-'0  1  11  ~/index1.html
-|4,48,1,11,1766140246,"~/index1.html"
-'1  3  7  ~/index.html
-|4,49,3,7,1766055866,"~/index.html"
+'0  4  3  ~/index.html
+|4,48,4,3,1766140526,"~/index.html"
+'1  1  11  ~/index1.html
+|4,49,1,11,1766140246,"~/index1.html"
+'2  3  7  ~/index.html
+|4,50,3,7,1766055866,"~/index.html"
+'3  3  7  ~/index.html
+|4,51,3,7,1766055866,"~/index.html"
 
 # Jumplist (newest first):
+-'  4  3  ~/index.html
+|4,39,4,3,1766140526,"~/index.html"
+-'  3  7  ~/index.html
+|4,39,3,7,1766140516,"~/index.html"
+-'  1  11  ~/index1.html
+|4,39,1,11,1766140246,"~/index1.html"
 -'  1  11  ~/index1.html
 |4,39,1,11,1766140246,"~/index1.html"
 -'  3  7  ~/index.html
@@ -41,8 +51,18 @@
 |4,39,1,0,1766055850,"~/index.html"
 -'  1  0  ~/index.html
 |4,39,1,0,1766055850,"~/index.html"
+-'  1  0  ~/index.html
+|4,39,1,0,1766055850,"~/index.html"
 
 # History of marks within files (newest to oldest):
+
+> ~/index.html
+	*	1766140523	0
+	"	4	3
+	^	4	4
+	.	4	3
+	+	3	8
+	+	4	3
 
 > ~/index1.html
 	*	1766140243	0
@@ -50,10 +70,3 @@
 	^	1	12
 	.	1	11
 	+	1	11
-
-> ~/index.html
-	*	1766055863	0
-	"	3	7
-	^	3	8
-	.	3	7
-	+	3	7
